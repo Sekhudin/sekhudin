@@ -1,13 +1,58 @@
 <p align="center">
-  <a href="https://syaikhu.com" target="_blank" rel="noreferrer"><img src="./images/background.png" alt="sekhudin's banner"></a>
+  <img src="./images/banner.webp" alt="Sekhudin's banner" width="100%">
 </p>
-<img src="https://komarev.com/ghpvc/?username=Sekhudin&color=blueviolet&style=flat&abbreviated=true&base=1200" align='right' alt="sekhudin" />
+
+<h3 align="center">Hey, I use Nix BTW ❄️</h3>
+
+<p align="center">
+  <a href="https://hub.xerj.org/contributors/Sekhudin">
+    <img src="https://hub.xerj.org/contributors/Sekhudin/badge.svg" alt="XERJ Corpus Hub contributor">
+  </a>
+</p>
+
+```nix
+{ whoami, ... }:
+
+{
+  me = whoami {
+    name = "Sekhudin";
+    nickname = "Jeje";
+    role = "Software Engineer";
+    location = "Central Java, Indonesia";
+
+    interests = [
+      "TypeScript"
+      "Go"
+      "Backend"
+      "Nix/NixOS"
+      "Developer tooling"
+    ];
+
+    x = "@jejeych";
+    email = "sekhudin.eng@gmail.com";
+    website = "syaikhu.com";
+    blog = "blog.syaikhu.com";
+  };
+}
+```
+
+<p align="center">
+  <em>“We have free will!”</em><br>
+  <sub>Freedom within isolated boundaries.</sub>
+</p>
+
 <br>
 
-<h3 align="center">Hi there👋, I'm Sekhudin</h3>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sekhudin&theme=github_dark" alt="Sekhudin's GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sekhudin&theme=github_dark" alt="Sekhudin's top languages">
+</p>
 
-### 🤝 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sekhudin/) [![Medium](https://img.shields.io/badge/hashnode-7C3AED?&style=for-the-badge&logo=hashnode&logoColor=white)](https://blog.syaikhu.com/)
-</br>
-- 💬 If you have any question/feedback, please do not hesitate to <b><a href="mailto:sekhudinpbg3@gmail.com">reach out to me!</a><b/>
-</br>
+##### Let's connect
+
+<p>
+  <a href="https://www.linkedin.com/in/sekhudin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/jejeych"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://syaikhu.com"><img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
+  <a href="https://blog.syaikhu.com/"><img src="https://img.shields.io/badge/Blog-7C3AED?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog"></a>
+</p>
