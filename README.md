@@ -1,13 +1,33 @@
 <p align="center">
-  <a href="https://syaikhu.com" target="_blank" rel="noreferrer"><img src="./images/background.png" alt="sekhudin's banner"></a>
+  <img src="./images/banner.jpeg" alt="Sekhudin's banner" width="100%">
 </p>
-<img src="https://komarev.com/ghpvc/?username=Sekhudin&color=blueviolet&style=flat&abbreviated=true&base=1200" align='right' alt="sekhudin" />
-<br>
 
-<h3 align="center">Hi there👋, I'm Sekhudin</h3>
+<h3 align="center">Hey, I use Nix BTW ❄️</h3>
 
-### 🤝 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sekhudin/) [![Medium](https://img.shields.io/badge/hashnode-7C3AED?&style=for-the-badge&logo=hashnode&logoColor=white)](https://blog.syaikhu.com/)
-</br>
-- 💬 If you have any question/feedback, please do not hesitate to <b><a href="mailto:sekhudinpbg3@gmail.com">reach out to me!</a><b/>
-</br>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sekhudin&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Sekhudin's GitHub stats">
+</p>
+
+### Community & contributions
+
+<p align="center">
+  <a href="https://hub.xerj.org/contributors/Sekhudin">
+    <img src="https://hub.xerj.org/contributors/Sekhudin/badge.svg" alt="XERJ Corpus Hub contributor">
+  </a>
+</p>
+
+### Let's connect
+
+<p>
+  <a href="https://www.linkedin.com/in/sekhudin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/jejeych"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://syaikhu.com"><img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
+  <a href="https://blog.syaikhu.com/"><img src="https://img.shields.io/badge/Blog-7C3AED?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog"></a>
+</p>
+
+📧 [sekhudin.eng@gmail.com](mailto:sekhudin.eng@gmail.com)
+
+### Motto
+
+> We have free will!<br>
+> <em>Freedom within isolated boundaries.</em>
