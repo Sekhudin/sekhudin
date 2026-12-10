@@ -1,19 +1,46 @@
 <p align="center">
-  <img src="./images/banner.jpeg" alt="Sekhudin's banner" width="100%">
+  <img src="./images/banner.webp" alt="Sekhudin's banner" width="100%">
 </p>
 
 <h3 align="center">Hey, I use Nix BTW ❄️</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sekhudin&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Sekhudin's GitHub stats">
-</p>
-
-### Community & contributions
-
-<p align="center">
   <a href="https://hub.xerj.org/contributors/Sekhudin">
     <img src="https://hub.xerj.org/contributors/Sekhudin/badge.svg" alt="XERJ Corpus Hub contributor">
   </a>
+</p>
+
+```nix
+{ whoami, ... }:
+
+{
+  me = whoami {
+    name = "Sekhudin";
+    nickname = "Jeje";
+    role = "Software Engineer";
+    location = "Central Java, Indonesia";
+
+    interests = [
+      "TypeScript"
+      "Go"
+      "Backend"
+      "Nix/NixOS"
+      "Developer tooling"
+    ];
+
+    x = "@jejeych";
+    email = "sekhudin.eng@gmail.com";
+    website = "syaikhu.com";
+    blog = "blog.syaikhu.com";
+  };
+}
+```
+
+> We have free will!<br>
+> <em>Freedom within isolated boundaries.</em>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sekhudin&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Sekhudin's GitHub stats">
 </p>
 
 ### Let's connect
@@ -24,10 +51,3 @@
   <a href="https://syaikhu.com"><img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
   <a href="https://blog.syaikhu.com/"><img src="https://img.shields.io/badge/Blog-7C3AED?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog"></a>
 </p>
-
-📧 [sekhudin.eng@gmail.com](mailto:sekhudin.eng@gmail.com)
-
-### Motto
-
-> We have free will!<br>
-> <em>Freedom within isolated boundaries.</em>
