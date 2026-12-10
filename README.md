@@ -36,14 +36,19 @@
 }
 ```
 
-> We have free will!<br>
-> <em>Freedom within isolated boundaries.</em>
+<p align="center">
+  <em>“We have free will!”</em><br>
+  <sub>Freedom within isolated boundaries.</sub>
+</p>
+
+<br>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sekhudin&theme=github_dark" alt="Sekhudin's GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sekhudin&theme=github_dark" alt="Sekhudin's top languages">
 </p>
 
-### Let's connect
+##### Let's connect
 
 <p>
   <a href="https://www.linkedin.com/in/sekhudin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
