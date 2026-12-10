@@ -40,7 +40,7 @@
 > <em>Freedom within isolated boundaries.</em>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sekhudin&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Sekhudin's GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sekhudin&theme=github_dark" alt="Sekhudin's GitHub stats">
 </p>
 
 ### Let's connect
